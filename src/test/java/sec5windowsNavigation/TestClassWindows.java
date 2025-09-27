@@ -25,7 +25,7 @@ public class TestClassWindows {
         //Browser Maximize
         driver.manage().window().maximize();
 
-        Thread.sleep(3000);
+        Thread.sleep(4000);
         driver.navigate().refresh();
 
         //Specific Dimension
